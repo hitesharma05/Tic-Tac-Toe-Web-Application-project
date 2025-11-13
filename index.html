@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe (Keyboard + Sound + Score)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎯 Tic Tac Toe</h1>
+    <p class="instructions">
+      Use ⬆️⬇️⬅️➡️ to move • Press ENTER or SPACE to place X
+    </p>
+
+    <div class="scoreboard">
+      <span id="playerScore">You: 0</span> | 
+      <span id="aiScore">AI: 0</span>
+    </div>
+
+    <div id="board" class="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <h2 id="status">Your Turn (X)</h2>
+    <button id="resetBtn">Restart Game</button>
+
+    <!-- Sound effects -->
+    <audio id="moveSound" src="https://cdn.pixabay.com/download/audio/2021/09/07/audio_9ad7f729b4.mp3?filename=click-124467.mp3"></audio>
+    <audio id="winSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_f1f3bb79b0.mp3?filename=win-game-1-230515.mp3"></audio>
+    <audio id="loseSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_f7db0e7e28.mp3?filename=game-over-arcade-6435.mp3"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
